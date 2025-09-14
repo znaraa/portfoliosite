@@ -138,8 +138,6 @@ export default function Header() {
                 className="text-xl sm:text-2xl lg:text-3xl font-black group flex items-center gap-2 transition-all duration-300 cursor-pointer"
               >
                 <span className={`bg-gradient-to-r ${themeConfig.primaryGradient} bg-clip-text text-transparent`}>
-
-                </button>
                   {personalInfo.nickname}
                 </span>
                 <span className="text-xs bg-black/40 border border-cyan-500/30 px-2 py-1 rounded-md text-cyan-400 font-mono">
