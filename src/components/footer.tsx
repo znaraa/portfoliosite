@@ -34,7 +34,7 @@ export const Footer = () => {
   ].filter(link => link.href); // Only show links that have URLs
 
   return (
-    <section className="px-4 sm:px-6 md:px-8 lg:px-12 bg-black relative">
+    <section className="px-4 sm:px-6 md:px-8 lg:px-12 bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 relative">
       {/* Enhanced Grid Background */}
       <div className="absolute inset-0 opacity-6">
         <div className="h-full w-full bg-line-grid-sm" />
@@ -52,8 +52,8 @@ export const Footer = () => {
           <div className="sm:col-span-2 lg:col-span-2">
             <Link href="#home" className="text-xl sm:text-2xl font-black group">
               <div className="text-xl sm:text-2xl font-black">
-                <span className="bg-gradient-to-r from-cyan-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent">NARA</span>
-                <span className="text-cyan-400">.online</span>
+                <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-blue-400 bg-clip-text text-transparent">NARA</span>
+                <span className="text-blue-400">.online</span>
               </div>
             </Link>
             <p className="mt-3 sm:mt-4 text-sm sm:text-base text-gray-400 max-w-md leading-relaxed">
@@ -71,7 +71,7 @@ export const Footer = () => {
                     asChild
                     size="icon"
                     variant="outline"
-                    className="h-9 w-9 sm:h-10 sm:w-10 bg-gray-800/50 border-gray-700 hover:bg-gray-700 hover:border-cyan-400/50 transition-all duration-300"
+                    className="h-9 w-9 sm:h-10 sm:w-10 bg-gray-800/50 border-gray-700 hover:bg-gray-700 hover:border-blue-400/50 transition-all duration-300"
                   >
                     <Link
                       href={link.href}

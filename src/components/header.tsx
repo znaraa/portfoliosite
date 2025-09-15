@@ -119,9 +119,9 @@ export default function Header() {
     <>
       <header
         className={`fixed top-0 w-full z-40 transition-all duration-700 ${
-          isScrolled 
-            ? "bg-black/40 backdrop-blur-xl border-b border-cyan-500/10 shadow-2xl" 
-            : "bg-black/20 backdrop-blur-sm"
+          isScrolled
+            ? "bg-gradient-to-r from-blue-900/80 via-indigo-900/80 to-purple-900/80 backdrop-blur-xl border-b border-blue-500/20 shadow-2xl"
+            : "bg-gradient-to-r from-blue-900/40 via-indigo-900/40 to-purple-900/40 backdrop-blur-sm"
         }`}
       >
         <div className="container mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
